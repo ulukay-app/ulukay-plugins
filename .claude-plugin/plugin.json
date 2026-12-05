@@ -1,0 +1,13 @@
+{
+  "name": "ulukay",
+  "version": "1.0.0",
+  "description": "Connect Claude to your Ulukay notes and project tasks. Search, capture and organize notes, file them into folders and tags, and plan work on project boards, through Ulukay's MCP server.",
+  "author": {
+    "name": "Ulukay",
+    "url": "https://ulukay.app"
+  },
+  "homepage": "https://ulukay.app/en/docs/mcp-kurulumu",
+  "repository": "https://github.com/ulukay-app/ulukay-plugins",
+  "license": "MIT",
+  "keywords": ["notes", "tasks", "productivity", "knowledge-management", "project-management"]
+}

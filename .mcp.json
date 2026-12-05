@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ulukay": {
+      "type": "http",
+      "url": "https://api.ulukay.app/mcp"
+    }
+  }
+}

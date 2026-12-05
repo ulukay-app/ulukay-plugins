@@ -1,0 +1,17 @@
+{
+  "name": "ulukay",
+  "owner": {
+    "name": "Ulukay",
+    "url": "https://ulukay.app"
+  },
+  "metadata": {
+    "description": "Official Ulukay plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "ulukay",
+      "source": "./",
+      "description": "Connect Claude to your Ulukay notes and project tasks over MCP."
+    }
+  ]
+}
