@@ -9,5 +9,13 @@
   "homepage": "https://ulukay.app/en/docs/mcp-kurulumu",
   "repository": "https://github.com/ulukay-app/ulukay-plugins",
   "license": "MIT",
-  "keywords": ["notes", "tasks", "productivity", "knowledge-management", "project-management"]
+  "keywords": [
+    "notes",
+    "tasks",
+    "productivity",
+    "knowledge-management",
+    "project-management"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://ulukay.app/en/privacy"
 }
