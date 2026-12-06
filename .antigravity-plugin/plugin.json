@@ -4,7 +4,7 @@
   "displayName": "Ulukay",
   "version": "1.0.0",
   "description": "Connect Antigravity to your Ulukay notes and project tasks. Search, capture and organize notes, file them into folders and tags, and plan work on project boards, through Ulukay's MCP server.",
-  "logo": ".claude-plugin/icon.png",
+  "logo": "assets/logo.png",
   "author": {
     "name": "Ulukay",
     "url": "https://ulukay.app"
