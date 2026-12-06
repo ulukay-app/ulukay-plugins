@@ -25,6 +25,22 @@ OAuth; this repository holds no keys or tokens. You can revoke access at any tim
 
 Setup guide: https://ulukay.app/en/docs/mcp-kurulumu
 
+## Antigravity
+
+Install the plugin:
+
+```
+agy plugin install https://github.com/ulukay-app/ulukay-plugins
+```
+
+Alternatively, add only the MCP server:
+
+```
+agy mcp add ulukay https://api.ulukay.app/mcp
+```
+
+On first use, open `/mcp`, select Ulukay, and choose Authenticate to sign in in your browser.
+
 ## Safety
 
 The Ulukay connector has no delete tools. Tools that overwrite a value or remove a link are marked destructive,

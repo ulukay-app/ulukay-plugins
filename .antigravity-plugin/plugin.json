@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ulukay",
+  "displayName": "Ulukay",
+  "version": "1.0.0",
+  "description": "Connect Antigravity to your Ulukay notes and project tasks. Search, capture and organize notes, file them into folders and tags, and plan work on project boards, through Ulukay's MCP server.",
+  "logo": ".claude-plugin/icon.png",
+  "author": {
+    "name": "Ulukay",
+    "url": "https://ulukay.app"
+  },
+  "homepage": "https://ulukay.app/en/docs/mcp-kurulumu",
+  "license": "MIT",
+  "keywords": [
+    "notes",
+    "tasks",
+    "productivity",
+    "knowledge-management",
+    "project-management"
+  ],
+  "suggestedPrompts": [
+    "List my open tasks.",
+    "Search my notes.",
+    "Capture a new note."
+  ]
+}
